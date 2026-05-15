@@ -1,0 +1,8 @@
+# Ignorar archivos de entorno
+.env
+
+# Ignorar carpetas de Docker (por si acaso)
+db_data/
+
+# Ignorar logs
+*.log
